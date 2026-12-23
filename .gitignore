@@ -1,0 +1,25 @@
+# 本地编辑器和系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Go 构建、调试和测试产物
+/bin/
+/build/
+*.exe
+*.test
+*.out
+__debug_bin*
+coverage.html
+/goStudyProject
+
+# 本地环境配置
+.env
+.env.*
+!.env.example
+
+# 本地学习笔记编写规则
+/agent.md
+/AGENTS.md
